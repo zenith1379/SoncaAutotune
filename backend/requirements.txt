@@ -1,6 +1,6 @@
 fastapi==0.124.2
 uvicorn[standard]==0.38.0
-python-multipart==0.0.21
+python-multipart==0.0.31
 pedalboard==0.9.19
 soundfile==0.13.1
 librosa==0.11.0
